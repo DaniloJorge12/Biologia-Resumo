@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumão de Biologia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .heart-icon {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg py-6 shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i data-feather="book-open" class="text-indigo-600 w-8 h-8"></i>
+                    <h1 class="text-2xl font-bold text-indigo-800">Biologia Resumo</h1>
+                </div>
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-8">
+                        <li><a href="#circulacao" class="text-indigo-700 hover:text-indigo-900 font-medium">Circulação</a></li>
+                        <li><a href="#respiração" class="text-indigo-700 hover:text-indigo-900 font-medium">Respiração</a></li>
+                        <li><a href="#linfatico" class="text-indigo-700 hover:text-indigo-900 font-medium">Linfático</a></li>
+                        <li><a href="#celular" class="text-indigo-700 hover:text-indigo-900 font-medium">Celular</a></li>
+                    </ul>
+                </nav>
+                <button class="md:hidden">
+                    <i data-feather="menu" class="text-indigo-700 w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 gradient-bg">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold text-indigo-900 mb-4">Resumão Final de Biologia</h1>
+                    <p class="text-lg text-gray-700 mb-6">Tudo que precisa estudar para a prova da Tamires tá aqui</p>
+                    <div class="flex space-x-4">
+                        <a href="#circulacao" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition duration-300">Começar</a>
+                        <a href="#dicas" class="border-2 border-indigo-600 text-indigo-600 hover:bg-indigo-50 px-6 py-3 rounded-lg font-medium transition duration-300">Dicas</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Circulação Section -->
+    <section id="circulacao" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-2" data-aos="fade-up">Sistema Circulatório</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Entenda as diferenças entre veias e artérias e o caminho do sangue no coração</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md transition duration-300 card-hover" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-red-100 p-3 rounded-full mr-4">
+                            <i data-feather="arrow-up-right" class="text-red-600 w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800">Artérias vs Veias</h3>
+                    </div>
+                    <div class="space-y-4 text-gray-700">
+                        <p><span class="font-bold text-red-600">Artéria</span> → leva sangue do coração (na maioria, rico em O₂).</p>
+                        <p><span class="font-bold text-blue-600">Veia</span> → traz sangue para o coração (na maioria, pobre em O₂).</p>
+                        <div class="bg-indigo-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-indigo-800 mb-2">Diferenças:</h4>
+                            <p><span class="font-semibold">Artéria:</span> parede grossa, elástica, sem válvulas.</p>
+                            <p><span class="font-semibold">Veia:</span> parede fina, menos elástica, tem válvulas.</p>
+                        </div>
+                        <div class="bg-yellow-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-yellow-800 mb-2">🔑 Macete:</h4>
+                            <p>Artéria = <span class="font-bold">A</span>way (sai). Veia = <span class="font-bold">V</span>olta.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md transition duration-300 card-hover" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-purple-100 p-3 rounded-full mr-4">
+                            <i data-feather="heart" class="text-purple-600 w-6 h-6 heart-icon"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800">Circulação no Coração</h3>
+                    </div>
+                    <div class="space-y-4 text-gray-700">
+                        <p class="font-semibold">Ordem do sangue:</p>
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <p>Veia cava → Átrio direito → Ventrículo direito → Artéria pulmonar → Pulmão → Veias pulmonares → Átrio esquerdo → Ventrículo esquerdo → Aorta → Corpo.</p>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <p class="font-bold text-blue-800">Direita</p>
+                                <p>sangue pobre em O₂ (azul)</p>
+                            </div>
+                            <div class="bg-red-100 p-3 rounded-lg">
+                                <p class="font-bold text-red-800">Esquerda</p>
+                                <p>sangue rico em O₂ (vermelho)</p>
+                            </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Respiração Section -->
+    <section id="respiração" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-2" data-aos="fade-up">Sistema Respiratório</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Como funciona o processo de inspiração e expiração e a troca gasosa</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 card-hover" data-aos="fade-right">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-green-100 p-3 rounded-full mr-4">
+                            <i data-feather="wind" class="text-green-600 w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800">Pulmão e Respiração</h3>
+                    </div>
+                    <div class="space-y-4 text-gray-700">
+                        <p><span class="font-semibold">Músculos intercostais + diafragma</span> = bomba de ar.</p>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-blue-800 mb-2">Inspiração:</h4>
+                            <p>intercostais contraem → costelas sobem → diafragma desce → volume ↑ → pressão ↓ → ar entra.</p>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-purple-800 mb-2">Expiração:</h4>
+                            <p>relaxam → costelas descem → diafragma sobe → volume ↓ → pressão ↑ → ar sai.</p>
+                        </div>
+                        
+                        <div class="bg-yellow-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-yellow-800 mb-2">🔑 Macete:</h4>
+                            <p>Inspira = sobe, Expira = desce.</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4 mt-4">
+                            <div class="bg-green-100 p-3 rounded-lg">
+                                <p class="font-bold text-green-800">Bronquíolos:</p>
+                                <p>conduzem ar</p>
+                            </div>
+                            <div class="bg-teal-100 p-3 rounded-lg">
+                                <p class="font-bold text-teal-800">Alvéolos:</p>
+                                <p>troca gasosa (O₂ entra no sangue, CO₂ sai)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 card-hover" data-aos="fade-left">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-orange-100 p-3 rounded-full mr-4">
+                            <i data-feather="activity" class="text-orange-600 w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800">Visualização</h3>
+                    </div>
+                    <div class="space-y-6">
+                        
+                        <div class="bg-indigo-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-indigo-800 mb-2">Processo de Troca Gasosa:</h4>
+                            <ol class="list-decimal pl-5 space-y-2">
+                                <li>Ar entra pelas vias respiratórias</li>
+                                <li>Chega aos alvéolos pulmonares</li>
+                                <li>O oxigênio difunde-se para o sangue</li>
+                                <li>O gás carbônico difunde-se dos capilares para os alvéolos</li>
+                                <li>O ar rico em CO₂ é expirado</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Linfático Section -->
+    <section id="linfatico" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-2" data-aos="fade-up">Sistema Linfático</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">O sistema de drenagem e defesa do corpo humano</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-gray-50 p-8 rounded-xl shadow-md transition duration-300 card-hover" data-aos="zoom-in">
+                <div class="flex items-center mb-6">
+                    <div class="bg-purple-100 p-3 rounded-full mr-4">
+                        <i data-feather="filter" class="text-purple-600 w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800">Funções Principais</h3>
+                </div>
+                
+                <div class="space-y-6 text-gray-700">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-blue-50 p-5 rounded-lg">
+                            <h4 class="font-bold text-blue-800 mb-2">1. Drenagem de líquidos</h4>
+                            <p>Recolhe o excesso de líquido dos tecidos e devolve para a circulação sanguínea, evitando inchaço (edema).</p>
+                        </div>
+                        <div class="bg-green-50 p-5 rounded-lg">
+                            <h4 class="font-bold text-green-800 mb-2">2. Defesa imunológica</h4>
+                            <p>Os linfonodos produzem linfócitos que filtram e destroem microrganismos e substâncias estranhas.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-4 rounded-lg">
+                        <h4 class="font-bold text-yellow-800 mb-2">🔑 Macete:</h4>
+                        <p>Pense no sistema linfático como o "esgoto/filtro" do corpo - coleta resíduos e protege contra invasores.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Respiração Celular Section -->
+    <section id="celular" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-2" data-aos="fade-up">Respiração Celular</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">Como as células produzem energia para o corpo</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 card-hover" data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <div class="bg-red-100 p-3 rounded-full mr-4">
+                            <i data-feather="zap" class="text-red-600 w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800">Equação da Respiração Celular</h3>
+                    </div>
+                    
+                    <div class="space-y-6 text-gray-700">
+                        <div class="bg-indigo-50 p-5 rounded-lg text-center">
+                            <p class="text-2xl font-bold text-indigo-800">
+                                Glicose + O₂ → CO₂ + H₂O + energia (ATP)
+                            </p>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-2">Onde ocorre:</h4>
+                                <div class="flex items-center bg-green-50 p-4 rounded-lg">
+                                    <i data-feather="circle" class="text-green-600 w-5 h-5 mr-3"></i>
+                                    <p>Mitocôndria (organela celular)</p>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 mb-2">Função principal:</h4>
+                                <div class="flex items-center bg-blue-50 p-4 rounded-lg">
+                                    <i data-feather="battery-charging" class="text-blue-600 w-5 h-5 mr-3"></i>
+                                    <p>Gerar energia (ATP) para o corpo</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-yellow-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-yellow-800 mb-2">🔑 Macete:</h4>
+                            <p>Pense em "comer açúcar + respirar oxigênio" = gera energia, solta gás carbônico e água</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dicas Section -->
+    <section id="dicas" class="py-16 bg-indigo-700 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2" data-aos="fade-up">🚀 Dicas para Decorar</h2>
+                <div class="w-20 h-1 bg-white mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto opacity-90" data-aos="fade-up" data-aos-delay="100">Truques visuais para memorizar os conceitos importantes</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-indigo-600 p-6 rounded-xl" data-aos="fade-up" data-aos-delay="0">
+                    <div class="bg-white bg-opacity-20 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="heart" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Circulação</h3>
+                    <p class="opacity-90">Desenha duas caixas → direita azul (sem O₂), esquerda vermelha (com O₂).</p>
+                </div>
+                
+                <div class="bg-indigo-600 p-6 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-white bg-opacity-20 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="arrow-up-right" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Veia/Artéria</h3>
+                    <p class="opacity-90">Lembra do A = Away (sai), V = Volta.</p>
+                </div>
+                
+                <div class="bg-indigo-600 p-6 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-white bg-opacity-20 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="wind" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Respiração</h3>
+                    <p class="opacity-90">Pensa numa caixa abrindo (inspiração) e fechando (expiração).</p>
+                </div>
+                
+                <div class="bg-indigo-600 p-6 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-white bg-opacity-20 p-3 rounded-full w-12 h-12 flex items-center justify-center mb-4">
+                        <i data-feather="droplet" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Linfático</h3>
+                    <p class="opacity-90">Imagina canos de esgoto filtrando e devolvendo água limpa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-900 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i data-feather="book-open" class="text-indigo-300 w-6 h-6"></i>
+                        <h2 class="text-xl font-bold">Biologia Resumo</h2>
+                    </div>
+                    <p class="text-indigo-300 mt-2">A Tamires ensina, e Danilo replica aqui 😄</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 8,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
